@@ -1,7 +1,7 @@
 class HttpServer < Formula
   desc "A small application with no dependencies to expose a local folder as an HTTP server. It includes a file explorer and a Markdown renderer."
   homepage "https://www.httpserver.app"
-  version "2.10.1"
+  version "2.10.2"
   license "MIT"
   #
   # MacOS builds
@@ -9,13 +9,13 @@ class HttpServer < Formula
   on_macos do
     # MacOS ARM64 builds
     if Hardware::CPU.arm?
-      sha256 "12e8e82b217d3b07456497fbc9e3449b501727afdff953bfbc1d3e0ccebd3860"
-      url "https://github.com/patrickdappollonio/http-server/releases/download/v2.10.1/http-server_darwin_arm64.tar.gz"
+      sha256 "a0982fc8d8d8b249e64563550155314324016faa94146818b56b3abc1d848af1"
+      url "https://github.com/patrickdappollonio/http-server/releases/download/v2.10.2/http-server_darwin_arm64.tar.gz"
     end
     # MacOS Intel builds
     if Hardware::CPU.intel?
-      sha256 "4ae72ae2966f78ae5626dd0cbd4471e1688cf734ecfa281a008bfa539ca87b70"
-      url "https://github.com/patrickdappollonio/http-server/releases/download/v2.10.1/http-server_darwin_x86_64.tar.gz"
+      sha256 "8b126735fd3d05344e7f59854f51a4cf8dd3604690d33f6fdbfbbbf05276ec15"
+      url "https://github.com/patrickdappollonio/http-server/releases/download/v2.10.2/http-server_darwin_x86_64.tar.gz"
     end
   end
   #
@@ -24,18 +24,18 @@ class HttpServer < Formula
   on_linux do
     # Linux Intel 64bit builds
     if Hardware::CPU.intel? && Hardware::CPU.is_64_bit?
-      sha256 "abfde9ea9c24804cd12167dc5a263aa342c28324d836c5164b6bb1eb7b5a4cc3"
-      url "https://github.com/patrickdappollonio/http-server/releases/download/v2.10.1/http-server_linux_x86_64.tar.gz"
+      sha256 "04ca926e6b18e4a7f67f4f07b56f2a31efb6e188356c03fbff27340f8d25c374"
+      url "https://github.com/patrickdappollonio/http-server/releases/download/v2.10.2/http-server_linux_x86_64.tar.gz"
     end
     # Linux ARM64 builds
     if Hardware::CPU.arm? && Hardware::CPU.is_64_bit?
-      sha256 "a7cf67608965ce39902e270f9926df7d759f26ff1bc06df470f768ceda6adaed"
-      url "https://github.com/patrickdappollonio/http-server/releases/download/v2.10.1/http-server_linux_arm64.tar.gz"
+      sha256 "f37cc03b207190abee1f4875dddbf04d03958789a311ffb130aff1b5e6c0f1f0"
+      url "https://github.com/patrickdappollonio/http-server/releases/download/v2.10.2/http-server_linux_arm64.tar.gz"
     end
     # Linux ARM (non-64) builds
     if Hardware::CPU.arm? && !Hardware::CPU.is_64_bit?
-      sha256 "5b0efb35f4b28a012811e24dbd4284ab912fdadde463a24c688cf4994153e35a"
-      url "https://github.com/patrickdappollonio/http-server/releases/download/v2.10.1/http-server_linux_arm.tar.gz"
+      sha256 "4c2a0ae785019bcacd4b3425666433468ad298588dc788126f03aff99d0d8f8b"
+      url "https://github.com/patrickdappollonio/http-server/releases/download/v2.10.2/http-server_linux_arm.tar.gz"
     end
   end
 
@@ -48,4 +48,4 @@ end
 # GitHub release assets when they haven't changed. This improves
 # performance and reduces load on GitHub servers.
 # ------------------------------------------------------------------
-# TAPGEN_CACHE: {"tag":"v2.10.1","repository":"patrickdappollonio/http-server","cached_at":"2026-04-20T01:07:05.717972987-04:00","assets":[{"id":400364161,"filename":"http-server_darwin_arm64.tar.gz","url":"https://github.com/patrickdappollonio/http-server/releases/download/v2.10.1/http-server_darwin_arm64.tar.gz","sha256":"12e8e82b217d3b07456497fbc9e3449b501727afdff953bfbc1d3e0ccebd3860"},{"id":400364128,"filename":"http-server_darwin_x86_64.tar.gz","url":"https://github.com/patrickdappollonio/http-server/releases/download/v2.10.1/http-server_darwin_x86_64.tar.gz","sha256":"4ae72ae2966f78ae5626dd0cbd4471e1688cf734ecfa281a008bfa539ca87b70"},{"id":400364138,"filename":"http-server_linux_arm.tar.gz","url":"https://github.com/patrickdappollonio/http-server/releases/download/v2.10.1/http-server_linux_arm.tar.gz","sha256":"5b0efb35f4b28a012811e24dbd4284ab912fdadde463a24c688cf4994153e35a"},{"id":400364129,"filename":"http-server_linux_arm64.tar.gz","url":"https://github.com/patrickdappollonio/http-server/releases/download/v2.10.1/http-server_linux_arm64.tar.gz","sha256":"a7cf67608965ce39902e270f9926df7d759f26ff1bc06df470f768ceda6adaed"},{"id":400364130,"filename":"http-server_linux_x86_64.tar.gz","url":"https://github.com/patrickdappollonio/http-server/releases/download/v2.10.1/http-server_linux_x86_64.tar.gz","sha256":"abfde9ea9c24804cd12167dc5a263aa342c28324d836c5164b6bb1eb7b5a4cc3"}]}
+# TAPGEN_CACHE: {"tag":"v2.10.2","repository":"patrickdappollonio/http-server","cached_at":"2026-11-30T10:10:58.919413357-05:00","assets":[{"id":811670257,"filename":"http-server_darwin_arm64.tar.gz","url":"https://github.com/patrickdappollonio/http-server/releases/download/v2.10.2/http-server_darwin_arm64.tar.gz","sha256":"a0982fc8d8d8b249e64563550155314324016faa94146818b56b3abc1d848af1"},{"id":811670255,"filename":"http-server_darwin_x86_64.tar.gz","url":"https://github.com/patrickdappollonio/http-server/releases/download/v2.10.2/http-server_darwin_x86_64.tar.gz","sha256":"8b126735fd3d05344e7f59854f51a4cf8dd3604690d33f6fdbfbbbf05276ec15"},{"id":811670253,"filename":"http-server_linux_arm.tar.gz","url":"https://github.com/patrickdappollonio/http-server/releases/download/v2.10.2/http-server_linux_arm.tar.gz","sha256":"4c2a0ae785019bcacd4b3425666433468ad298588dc788126f03aff99d0d8f8b"},{"id":811670333,"filename":"http-server_linux_arm64.tar.gz","url":"https://github.com/patrickdappollonio/http-server/releases/download/v2.10.2/http-server_linux_arm64.tar.gz","sha256":"f37cc03b207190abee1f4875dddbf04d03958789a311ffb130aff1b5e6c0f1f0"},{"id":811670326,"filename":"http-server_linux_x86_64.tar.gz","url":"https://github.com/patrickdappollonio/http-server/releases/download/v2.10.2/http-server_linux_x86_64.tar.gz","sha256":"04ca926e6b18e4a7f67f4f07b56f2a31efb6e188356c03fbff27340f8d25c374"}]}
