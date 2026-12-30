@@ -1,14 +1,14 @@
 cask "claude-usage-tray" do
-  version "1.0.13"
+  version "1.0.14"
   # MacOS ARM64 builds
   on_arm do
-    sha256 "13b6bde357a1aa1d1b4dc49941eededd8c12a2c1466888eaa7cb9666aa4a12a3"
-    url "https://github.com/patrickdappollonio/claude-usage-tray/releases/download/v1.0.13/claude-usage-tray_1.0.13_darwin_arm64_app.zip"
+    sha256 "bfeff02113115700790b9a2b2cb71100196518814fa22206d7a6a402e1cfb914"
+    url "https://github.com/patrickdappollonio/claude-usage-tray/releases/download/v1.0.14/claude-usage-tray_1.0.14_darwin_arm64_app.zip"
   end
   # MacOS Intel builds
   on_intel do
-    sha256 "e5b2cb94085d2ab400613ee256af9b89df17404b086acf763c0d0108fd0f902f"
-    url "https://github.com/patrickdappollonio/claude-usage-tray/releases/download/v1.0.13/claude-usage-tray_1.0.13_darwin_amd64_app.zip"
+    sha256 "18a40a0e338372904d8dfb6a4924f4e37e029ef34bf8b0c4c65503d47622f825"
+    url "https://github.com/patrickdappollonio/claude-usage-tray/releases/download/v1.0.14/claude-usage-tray_1.0.14_darwin_amd64_app.zip"
   end
 
   name "Claude Usage Tray"
@@ -23,4 +23,4 @@ end
 # GitHub release assets when they haven't changed. This improves
 # performance and reduces load on GitHub servers.
 # ------------------------------------------------------------------
-# TAPGEN_CACHE: {"tag":"v1.0.13","repository":"patrickdappollonio/claude-usage-tray","cached_at":"2026-12-28T20:14:35.620404995-05:00","assets":[{"id":961941551,"filename":"claude-usage-tray_1.0.13_darwin_amd64_app.zip","url":"https://github.com/patrickdappollonio/claude-usage-tray/releases/download/v1.0.13/claude-usage-tray_1.0.13_darwin_amd64_app.zip","sha256":"e5b2cb94085d2ab400613ee256af9b89df17404b086acf763c0d0108fd0f902f"},{"id":961944787,"filename":"claude-usage-tray_1.0.13_darwin_arm64_app.zip","url":"https://github.com/patrickdappollonio/claude-usage-tray/releases/download/v1.0.13/claude-usage-tray_1.0.13_darwin_arm64_app.zip","sha256":"13b6bde357a1aa1d1b4dc49941eededd8c12a2c1466888eaa7cb9666aa4a12a3"}]}
+# TAPGEN_CACHE: {"tag":"v1.0.14","repository":"patrickdappollonio/claude-usage-tray","cached_at":"2026-12-29T22:09:20.948206052-05:00","assets":[{"id":968910319,"filename":"claude-usage-tray_1.0.14_darwin_amd64_app.zip","url":"https://github.com/patrickdappollonio/claude-usage-tray/releases/download/v1.0.14/claude-usage-tray_1.0.14_darwin_amd64_app.zip","sha256":"18a40a0e338372904d8dfb6a4924f4e37e029ef34bf8b0c4c65503d47622f825"},{"id":968910312,"filename":"claude-usage-tray_1.0.14_darwin_arm64_app.zip","url":"https://github.com/patrickdappollonio/claude-usage-tray/releases/download/v1.0.14/claude-usage-tray_1.0.14_darwin_arm64_app.zip","sha256":"bfeff02113115700790b9a2b2cb71100196518814fa22206d7a6a402e1cfb914"}]}
